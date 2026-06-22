@@ -1,0 +1,25 @@
+# --- Secrets: never commit these ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- Project data (local only) ---
+# SQLite databases and raw scraped pages stay on your machine.
+*.db
+*.sqlite
+*.sqlite3
+data/raw/
+data/cache/
+
+# --- OS / editor noise ---
+.DS_Store
+.idea/
+.vscode/
